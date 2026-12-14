@@ -1,0 +1,23 @@
+.loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 40px;
+  color: #5b6475;
+}
+
+.spinner {
+  width: 22px;
+  height: 22px;
+  border: 3px solid #d0d6e2;
+  border-top-color: #12306b;
+  border-radius: 50%;
+  animation: tourne 1s linear infinite;
+}
+
+@keyframes tourne {
+  to {
+    transform: rotate(360deg);
+  }
+}

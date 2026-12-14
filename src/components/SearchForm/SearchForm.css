@@ -1,0 +1,43 @@
+.search-form {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+  padding: 16px;
+  border: 1px solid #dde2ec;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.field input,
+.field select {
+  padding: 7px 9px;
+  border: 1px solid #b9c1d0;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.field input {
+  width: 220px;
+}
+
+.btn-reset {
+  padding: 8px 10px;
+  border: none;
+  background: none;
+  color: #1a56c4;
+  font-size: 15px;
+  cursor: pointer;
+}
